@@ -695,10 +695,12 @@ dictionary BackgroundFetchOptions : BackgroundFetchUIOptions {
       1. Let |bgFetchMap| be |registration|'s [=active background fetches=].
       1. If |registration|'s [=service worker registration/active worker=] is null, then reject |promise| with a {{TypeError}} and abort these steps.
       1. If |bgFetchMap|[|id|] [=map/exists=], [=reject=] |promise| with a {{TypeError}} and abort these steps.
-      1. Let |requestBodiesRemaining| be the [=list/size=] of |requests|.
+      1. Let |requestBodiesRemaining| be 0.
       1. Let |requestReadFailed| be false.
-      1. [=list/For each=] |request| of |requests|:
+      1. [=list/For each=] |record| of |records|:
+        1. Let |request| be |record|'s [=background fetch record/request=].
         1. If |request|'s [=request/body=] is null, then [=continue=].
+        1. Increment |requestBodiesRemaining| by 1.
         1. Let |stream| be |request|'s [=request/body=]'s [=body/stream=].
         1. Run these steps [=in parallel=]:
           1. Run these steps but [=abort when=] |requestReadFailed| is true:
