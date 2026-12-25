@@ -972,7 +972,7 @@ For the purposes of user-agent automation and application testing, this document
     <tbody>
       <tr>
         <th>[=request/Method=]</th>
-        <th>[=extension command URI template|URI Template=]</a></th>
+        <th>[=extension command URI template|URI Template=]</th>
       </tr>
       <tr>
         <td>POST</td>
