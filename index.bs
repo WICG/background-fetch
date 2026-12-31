@@ -122,13 +122,13 @@ A <dfn>background fetch</dfn> consists of:
   * A <dfn>title</dfn> (a DOMString).
   * A <dfn>download total</dfn> (a number).
   * An <dfn>upload total</dfn> (a number).
-  * A <dfn>uploaded</dfn> (a number), initially 0.
+  * An <dfn>uploaded</dfn> (a number), initially 0.
   * A <dfn>result</dfn> (a {{BackgroundFetchResult}}), initially the empty string.
   * A <dfn>failure reason</dfn> (a {{BackgroundFetchFailureReason}}), initially the empty string.
   * A <dfn>records available flag</dfn> initially set.
   * <dfn>Icons</dfn> (a [=list=] of {{ImageResource}}s).
   * A <dfn>service worker registration</dfn> (a [=/service worker registration=]).
-  * A <dfn>update handling queue</dfn> (a [=parallel queue=]), initially the result of [=starting a new parallel queue=].
+  * An <dfn>update handling queue</dfn> (a [=parallel queue=]), initially the result of [=starting a new parallel queue=].
   * A <dfn>paused flag</dfn>, initially unset.
   * A <dfn>abort all flag</dfn>, initially unset.
 
@@ -808,7 +808,7 @@ enum BackgroundFetchFailureReason {
 
   * A <dfn>background fetch</dfn> (a [=/background fetch=]).
   * A <dfn>downloaded</dfn> (a number), initially a copy of [=BackgroundFetchRegistration/background fetch=]'s [=background fetch/stored body bytes total=].
-  * A <dfn>uploaded</dfn> (a number), initially a copy of [=BackgroundFetchRegistration/background fetch=]'s [=background fetch/uploaded=].
+  * An <dfn>uploaded</dfn> (a number), initially a copy of [=BackgroundFetchRegistration/background fetch=]'s [=background fetch/uploaded=].
   * A <dfn>result</dfn> (a {{BackgroundFetchResult}}), initially a copy of [=BackgroundFetchRegistration/background fetch=]'s [=background fetch/result=].
   * A <dfn>failure reason</dfn> (a {{BackgroundFetchFailureReason}}), initially a copy of [=BackgroundFetchRegistration/background fetch=]'s [=background fetch/failure reason=].
   * An <dfn>id</dfn> (a number), a copy of [=BackgroundFetchRegistration/background fetch=]'s [=background fetch/id=].
