@@ -220,7 +220,7 @@ Note: This is the algorithm that manages the 'background' parts of a background 
   1. [=list/For each=] |record| in |bgFetch|'s [=background fetch/records=], run these steps [=in parallel=]:
     1. [=Complete a record=] for |bgFetch| and |record|.
     1. Let |result| be |record|'s [=background fetch record/response data=]'s [=background fetch response/result=].
-    1. If |failureReason| is not the empty string:
+    1. If |failureReason| is the empty string and |result| is not `"success"`:
       1. Assert: |result| is not `"redundant"`.
       1. Set |failureReason| to |result|.
     1. Increment |settledFetches| by 1.
